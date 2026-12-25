@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "notes": "补上游 MIT 开源声明；修竖屏花牌与分数显示；财神碰保持财神原样、吃牌改直接显示牌面；临海/仙居加听牌与剩余张数提示",
+  "version": "1.0.3",
+  "notes": "新增拖拉机（双升）玩法；修复App内更新进度与自动安装；仙居可碰可杠时自选、未胡台数按新口径；修复竖屏中心偏右",
   "apk": "https://raw.githubusercontent.com/wuyaohui2007/dandan-aipai/main/dandan-aipai.apk",
   "apkMirror": "https://github.com/wuyaohui2007/dandan-aipai/raw/main/dandan-aipai.apk",
-  "size": 5484393
+  "size": 5513872
 }
