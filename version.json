@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "notes": "首个正式版：新增仙居麻将，修正风座轮转与结算口径，新增 App 内检查更新",
+  "version": "1.0.1",
+  "notes": "补上游 MIT 开源声明；修竖屏花牌与分数显示；财神碰保持财神原样、吃牌改直接显示牌面；临海/仙居加听牌与剩余张数提示",
   "apk": "https://raw.githubusercontent.com/wuyaohui2007/dandan-aipai/main/dandan-aipai.apk",
   "apkMirror": "https://github.com/wuyaohui2007/dandan-aipai/raw/main/dandan-aipai.apk",
-  "size": 5480651
+  "size": 5484393
 }
