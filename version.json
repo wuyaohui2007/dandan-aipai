@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
-  "notes": "仙居花牌放大、结算改为直接显示具体花牌；台面打出的牌整体放大且不挤乱布局；加固App内更新（实时进度、下载完自动弹安装器、权限返回续更、备用下载线路）",
+  "version": "1.0.5",
+  "notes": "修复仙居花牌牌堆：梅兰竹菊春夏秋冬各 1 张；结算页花牌只在台数后显示，牌列不再重复显示",
   "apk": "https://raw.githubusercontent.com/wuyaohui2007/dandan-aipai/main/dandan-aipai.apk",
   "apkMirror": "https://github.com/wuyaohui2007/dandan-aipai/raw/main/dandan-aipai.apk",
-  "size": 5514436
+  "size": 5514504
 }
