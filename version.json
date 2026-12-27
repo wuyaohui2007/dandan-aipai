@@ -1,7 +1,7 @@
 {
-  "version": "1.0.3",
-  "notes": "新增拖拉机（双升）玩法；修复App内更新进度与自动安装；仙居可碰可杠时自选、未胡台数按新口径；修复竖屏中心偏右",
+  "version": "1.0.4",
+  "notes": "仙居花牌放大、结算改为直接显示具体花牌；台面打出的牌整体放大且不挤乱布局；加固App内更新（实时进度、下载完自动弹安装器、权限返回续更、备用下载线路）",
   "apk": "https://raw.githubusercontent.com/wuyaohui2007/dandan-aipai/main/dandan-aipai.apk",
   "apkMirror": "https://github.com/wuyaohui2007/dandan-aipai/raw/main/dandan-aipai.apk",
-  "size": 5513872
+  "size": 5514436
 }
