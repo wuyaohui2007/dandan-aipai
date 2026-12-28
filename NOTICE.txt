@@ -6,6 +6,7 @@
 MIT License
 
 Copyright (c) 2026 solitern
+Copyright (c) 2026 丹丹爱打牌 (modifications and additions)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -33,6 +34,15 @@ SOFTWARE.
 原玩法规则说明见 docs/tractor-rules.md，随源码一并保留。
 
 本程序新增、修改部分的版权：Copyright (c) 2026 丹丹爱打牌。
+
+------------------------------------------------------------
+
+麻将玩法（四川麻将·成都血战到底、临海麻将、仙居麻将等）
+规则引擎、电脑玩家（机器人）与界面均为本项目自行编写；玩法规则本身不受著作权保护。
+设计阶段参考过公开开源麻将项目（如 huacnlee/mahjong、esrrhs/mahjong_ai、kobalab/Majiang）的规则整理与交互思路，本项目未包含上述项目的源代码、素材或数据表。
+牌面、图标与音效为程序自行绘制或实时合成；后续如引入第三方素材，将在本节逐项列明来源与许可。
+
+------------------------------------------------------------
 
 随附第三方程序（棋类导师引擎），按各自许可证独立分发：
 - Stockfish（GPL-3.0），许可证全文见 engines/stockfish/COPYING.txt
