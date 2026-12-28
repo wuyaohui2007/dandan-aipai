@@ -1,7 +1,7 @@
 {
-  "version": "1.0.5",
-  "notes": "修复仙居花牌牌堆：梅兰竹菊春夏秋冬各 1 张；结算页花牌只在台数后显示，牌列不再重复显示",
-  "apk": "https://raw.githubusercontent.com/wuyaohui2007/dandan-aipai/main/dandan-aipai.apk",
-  "apkMirror": "https://github.com/wuyaohui2007/dandan-aipai/raw/main/dandan-aipai.apk",
-  "size": 5514504
+  "version": "1.0.8",
+  "notes": "仙居：白板刻/杠+1台，对手台数实时显示；临海：取消白板归位（3/4张白板不替换+1台）、平胡须无财神替代、吃上家且白板不参与吃、听牌提示按胡牌口径过滤；设置新增麻将导师开关，修复导师按钮被顶栏遮挡点不动",
+  "apk": "https://gitee.com/flyfoxwu/dandan-aipai/raw/main/dandan-aipai.apk",
+  "apkMirror": "https://gitee.com/flyfoxwu/dandan-aipai/raw/main/dandan-aipai.apk",
+  "size": 5529209
 }
