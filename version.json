@@ -1,7 +1,7 @@
 {
-  "version": "1.0.10",
-  "notes": "临海财神白板排手牌最左并金边；更新源修复为 GitHub 公开仓库 wuyaohui2007/dandan-aipai；四川导师精算改为逐局检查时间预算，不再卡顿；打包自动上传 GitHub",
+  "version": "1.0.11",
+  "notes": "导师开关移到顶栏聊天按钮左边；仙居0台形听不再提示听牌，电脑保留中发白/门风硬台",
   "apk": "https://raw.githubusercontent.com/wuyaohui2007/dandan-aipai/main/dandan-aipai.apk",
   "apkMirror": "https://github.com/wuyaohui2007/dandan-aipai/raw/main/dandan-aipai.apk",
-  "size": 5529249
+  "size": 5529489
 }
