@@ -1,7 +1,7 @@
 {
-  "version": "1.0.15",
-  "notes": "修复横竖屏切换后顶部灰条：主题窗口背景改纸色、适配小米刘海区域、退出牌桌重新恢复系统栏并延时刷新底色",
+  "version": "1.0.16",
+  "notes": "修复竖屏顶部灰条：牌桌横屏不再隐藏系统栏，避免小米/红米退出牌桌后状态栏下方残留灰条",
   "apk": "https://raw.githubusercontent.com/wuyaohui2007/dandan-aipai/main/dandan-aipai.apk",
   "apkMirror": "https://github.com/wuyaohui2007/dandan-aipai/raw/main/dandan-aipai.apk",
-  "size": 5529693
+  "size": 5529641
 }
