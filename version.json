@@ -1,7 +1,7 @@
 {
-  "version": "1.0.11",
-  "notes": "导师开关移到顶栏聊天按钮左边；仙居0台形听不再提示听牌，电脑保留中发白/门风硬台",
+  "version": "1.0.12",
+  "notes": "竖屏结算与设置可滚动、结算显示标题和胡牌张；临海仙居默认不限局数；仙居暗手3/4张实体硬张算1台；声明去掉闲亭",
   "apk": "https://raw.githubusercontent.com/wuyaohui2007/dandan-aipai/main/dandan-aipai.apk",
   "apkMirror": "https://github.com/wuyaohui2007/dandan-aipai/raw/main/dandan-aipai.apk",
-  "size": 5529489
+  "size": 5530041
 }
