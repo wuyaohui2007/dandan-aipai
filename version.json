@@ -1,7 +1,7 @@
 {
-  "version": "1.0.12",
-  "notes": "竖屏结算与设置可滚动、结算显示标题和胡牌张；临海仙居默认不限局数；仙居暗手3/4张实体硬张算1台；声明去掉闲亭",
+  "version": "1.0.13",
+  "notes": "进牌桌自动横屏、大厅跟随手机自由旋转；修复横屏退出后顶部灰条；服务端全员离线10分钟自动解散房间",
   "apk": "https://raw.githubusercontent.com/wuyaohui2007/dandan-aipai/main/dandan-aipai.apk",
   "apkMirror": "https://github.com/wuyaohui2007/dandan-aipai/raw/main/dandan-aipai.apk",
-  "size": 5530041
+  "size": 5530301
 }
