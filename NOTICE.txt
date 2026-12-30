@@ -1,6 +1,6 @@
 丹丹爱打牌 · 开源许可与致谢
 
-本程序基于 solitern/DeskPark（闲亭 DeskPark）二次开发。
+本程序基于 solitern/DeskPark 二次开发。
 上游项目：https://github.com/solitern/DeskPark
 
 MIT License
