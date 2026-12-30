@@ -1,7 +1,7 @@
 {
-  "version": "1.0.14",
-  "notes": "恢复1.0.12的界面与方向表现（保留牌桌横屏设置）；保留服务端全员离线10分钟自动解散房间",
+  "version": "1.0.15",
+  "notes": "修复横竖屏切换后顶部灰条：主题窗口背景改纸色、适配小米刘海区域、退出牌桌重新恢复系统栏并延时刷新底色",
   "apk": "https://raw.githubusercontent.com/wuyaohui2007/dandan-aipai/main/dandan-aipai.apk",
   "apkMirror": "https://github.com/wuyaohui2007/dandan-aipai/raw/main/dandan-aipai.apk",
-  "size": 5529557
+  "size": 5529693
 }
